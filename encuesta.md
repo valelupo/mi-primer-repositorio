@@ -1,0 +1,2 @@
+¿Qué expectativa tiene de la materia?
+Espero adquirir herramientas para poder diseñar y gestionar sistemas con base de datos de manera eficiente, y entender cómo aplicar estos conocimientos en situaciones reales, especialmente en el desarrollo de aplicaciones.
