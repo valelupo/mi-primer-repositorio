@@ -1,1 +1,3 @@
-# mi-primer-repositorio
+* Valeria Lupo 
+* legajo: 52868
+
